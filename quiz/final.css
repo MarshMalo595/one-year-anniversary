@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    background: #0B1020;
+    overflow: hidden;
+    font-family: "Poppins", sans-serif;
+}
+
+#finalVideo {
+    width: 100vw;
+    height: 100vh;
+    object-fit: contain;
+    background: black;
+    transition: opacity 1.5s ease;
+}
+
+#endingMessage {
+
+    display: none;
+
+    position: fixed;
+    inset: 0;
+
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    background: #0B1020;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 40px;
+}
+
+#endingMessage h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 4rem;
+    margin-bottom: 20px;
+}
+
+#endingMessage p {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.25rem;
+    line-height: 1.8;
+    max-width: 750px;
+}
